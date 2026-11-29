@@ -9,3 +9,10 @@
 ## Contexto del negocio
 
 Este proyecto es para una ferretería. Al usar las habilidades de marketing, adapta los consejos a una tienda física local de ferretería (clientes de la zona, contratistas, hogares), no a una empresa de software.
+
+## Archivos clave (leer al empezar)
+
+- `.agents/product-marketing.md` — contexto del negocio: datos, clientes, competencia y voz.
+- `marketing/historial-de-trabajo.md` — resumen de sesiones anteriores, decisiones y pendientes. Actualízalo al terminar cada sesión de trabajo.
+- `marketing/plan-de-marketing.md` — plan de 90 días.
+- `marketing/publicaciones/` — publicaciones por semana.

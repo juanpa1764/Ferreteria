@@ -120,16 +120,17 @@
 - Promociones: concretas (producto, precio, hasta cuándo)
 
 ## Pruebas de confianza
-**Datos:** Dueño de familia ferretera [POR CONFIRMAR: ¿cuántos años lleva la familia en el negocio?]
+**Datos:** Negocio propio desde hace 2 años y medio; el dueño viene de una familia ferretera con más de 20 años en el oficio.
 **Calificación en Google:** 5,0 ★ con 21 opiniones (noviembre 2026)
 **Testimonios:**
 > "Excelente servicio, encontré todas las herramientas que buscaba." — Cliente en Google
-**Marca visual:** aviso naranja con un muñeco de maestro (mascota). Usarlo en redes y piezas.
+**Marca visual:** ver `marca/guia-de-marca.md` (logos, colores, tipografía y reglas). Mascota: maestro de obra con casco azul.
 
 ## Objetivos
 **Objetivo del negocio:** Darse a conocer en Mariquita. Mucha gente todavía no sabe que la ferretería existe. Prioridad: conseguir más maestros de obra y más clientes de hogar.
 **Acción que queremos:** Que escriban al WhatsApp 322 743 1738 o que vengan a la Carrera 6 # 7-72.
-**Redes:** Facebook e Instagram [POR CONFIRMAR: nombres de usuario y número de seguidores]
+**Redes:** Instagram @ferreteriaelmaestro2024 · Facebook [POR CONFIRMAR: enlace] · [POR CONFIRMAR: número de seguidores]
+**Página web:** https://juanpa1764.github.io/Ferreteria/
 **Perfil de Google:** activo, con WhatsApp y teléfono. Categoría actual: "Tienda de herramientas" (cambiar a "Ferretería"). El horario publicado entre semana dice 7:30 a. m. (revisar: el real es 7:45 a. m.).
 
 ## Aprendizajes

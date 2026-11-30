@@ -12,12 +12,13 @@ Resumen de lo que se ha hecho en las sesiones con Claude Code, para que una sesi
 3. **Guía de marca guardada** en `marca/guia-de-marca.md`, con los tres logos originales en `marca/logos/`. `CLAUDE.md` ya la menciona.
 
 ### Decisiones tomadas
+- **Horario confirmado por el dueño (30 de noviembre):** lunes a viernes 7:30 a. m. a 6:00 p. m., sábado 8:00 a. m. a 5:00 p. m., domingo 9:00 a. m. a 1:00 p. m. Reemplaza el horario anterior (7:45 a 5:45 y sábado hasta 4:30).
 - En botones naranja el texto va en negro, no en blanco, para que se lea bien.
 - La página web no usa modo oscuro: el logo está hecho para fondos claros.
 - Para cambiar la página: editar `landing/` y copiar los archivos a la rama `gh-pages`.
 
 ### Pendientes
-- **Horario entre semana:** en la página quedó 7:30 a. m. (lo dijo el dueño el 27 de noviembre), pero el historial anterior dice que el real es 7:45 a. m. Confirmar y dejar igual en la página, en Google y aquí.
+- Revisar que el perfil de Google tenga el horario confirmado (ver abajo).
 - Enlace de Facebook para la página web.
 - Fotos reales del local y de obras para la página.
 - Unir la rama `landing-page` a `main`.
@@ -44,7 +45,7 @@ Resumen de lo que se ha hecho en las sesiones con Claude Code, para que una sesi
 ### Pendientes
 **En el perfil de Google:**
 - Cambiar la categoría principal de "Tienda de herramientas" a "Ferretería".
-- Corregir el horario entre semana: dice 7:30 a. m. y el real es 7:45 a. m. Revisar que el domingo esté puesto.
+- ~~Corregir el horario entre semana~~ Resuelto el 30 de noviembre: el horario correcto es 7:30 a. m. a 6:00 p. m. Revisar que el domingo esté puesto en Google.
 - Pegar la descripción sugerida y subir más fotos (cemento, varilla, teja, pinturas, domicilio).
 
 **Otros:**

@@ -16,8 +16,8 @@
 **Dirección:** Carrera 6 # 7-72, Mariquita, Tolima
 **WhatsApp / teléfono:** 322 743 1738
 **Horario:**
-- Lunes a viernes: 7:45 a. m. a 5:45 p. m.
-- Sábado: 8:00 a. m. a 4:30 p. m.
+- Lunes a viernes: 7:30 a. m. a 6:00 p. m.
+- Sábado: 8:00 a. m. a 5:00 p. m.
 - Domingo: 9:00 a. m. a 1:00 p. m.
 **Medios de pago:** Nequi, Davivienda, Bre-B y efectivo [POR CONFIRMAR: ¿tarjeta?]
 
@@ -131,7 +131,7 @@
 **Acción que queremos:** Que escriban al WhatsApp 322 743 1738 o que vengan a la Carrera 6 # 7-72.
 **Redes:** Instagram @ferreteriaelmaestro2024 · Facebook [POR CONFIRMAR: enlace] · [POR CONFIRMAR: número de seguidores]
 **Página web:** https://juanpa1764.github.io/Ferreteria/
-**Perfil de Google:** activo, con WhatsApp y teléfono. Categoría actual: "Tienda de herramientas" (cambiar a "Ferretería"). El horario publicado entre semana dice 7:30 a. m. (revisar: el real es 7:45 a. m.).
+**Perfil de Google:** activo, con WhatsApp y teléfono. Categoría actual: "Tienda de herramientas" (cambiar a "Ferretería"). Horario confirmado por el dueño el 30 de noviembre: lunes a viernes 7:30 a. m. a 6:00 p. m., sábado 8:00 a. m. a 5:00 p. m., domingo 9:00 a. m. a 1:00 p. m. Revisar que Google muestre lo mismo.
 
 ## Aprendizajes
 *Decisiones y lecciones probadas. Lo más nuevo primero.*

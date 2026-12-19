@@ -49,7 +49,7 @@ Que cada uno lo diga con sus palabras. Se ve más natural que leerlo.
 >
 > Venimos de familia ferretera y aquí encuentra cemento, varilla, teja, ladrillo, pinturas, cloro y herramientas para la obra o para la casa. Atendemos rápido y, si lo necesita, le llevamos el material.
 >
-> Abrimos de lunes a viernes de 7:45 a. m. a 5:45 p. m., los sábados de 8:00 a. m. a 4:30 p. m. y los domingos de 9:00 a. m. a 1:00 p. m.
+> Abrimos de lunes a viernes de 7:30 a. m. a 6:00 p. m., los sábados de 8:00 a. m. a 5:00 p. m. y los domingos de 9:00 a. m. a 1:00 p. m.
 >
 > Cotice por WhatsApp al 322 743 1738. Pague por Nequi, Davivienda o Bre-B.
 
